@@ -7,10 +7,12 @@ import {
 	RouterProvider,
 } from "@tanstack/react-router";
 import { useMcpHostContext, useMcpState } from "./context.tsx";
+import CalculatorPage from "./tools/calculator/index.tsx";
 import HelloPage from "./tools/hello/index.tsx";
 
 const TOOL_PAGES: Record<string, React.ComponentType> = {
 	hello_world: HelloPage,
+	calculator: CalculatorPage,
 };
 
 function ToolRouter() {
